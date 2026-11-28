@@ -7,3 +7,4 @@ langchain-google-genai
 ipykernel
 deepagents
 langgraph
+langchain-typesafe
