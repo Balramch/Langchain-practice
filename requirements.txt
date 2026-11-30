@@ -8,3 +8,5 @@ ipykernel
 deepagents
 langgraph
 langchain-typesafe
+fastmcp 
+markdownify

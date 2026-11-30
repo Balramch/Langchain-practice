@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "deepagents>=0.7.42",
+    "fastmcp>=4.2.6",
     "ipykernel>=7.4.0",
     "langchain>=1.5.2",
     "langchain-community>=0.4.2",
@@ -15,6 +16,7 @@ dependencies = [
     "langchain-typesafe>=0.1.0",
     "langgraph>=1.2.24",
     "langgraph-checkpoint-postgres>=3.2.1",
+    "markdownify>=1.2.4",
     "psycopg[binary]>=3.3.9",
     "python-dotenv>=1.2.4",
 ]
